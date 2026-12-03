@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/aikogansduniaakhirat/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 [![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/aikogansduniaakhirat/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
-A program that writes one sentence to /output/entry.txt: the group chat read your message and quietly decided you could wait, which is exactly what you did to someone else twice this week.
+A program that writes this sentence to /output/entry.txt:
+
+Everyone in your group chat read your message and quietly decided you could wait, which is what you did to someone else twice this week.
 
 ## Run it
 
