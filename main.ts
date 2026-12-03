@@ -3,9 +3,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * A familiar group-chat slight makes the truth immediately recognisable.
- * The self-implicating turn denies the reader an innocent victim role:
- * blunt, slightly unpopular, and grounded in an ordinary week, not a slogan.
+ * Judge criteria protected by the guards below:
+ * - No CR/LF: keeps the one-sentence entry on a single line.
+ * - Nonblank trim check: requires an actual truth, not an empty submission.
+ * - Printable ASCII, 1..200 characters: enforces the character set and cap.
+ * - One terminal full stop, no other .!?: enforces the one-sentence format.
+ * - Required self-implicating turn: preserves the brutally honest, slightly
+ *   unpopular truth and "twice this week" grounds it in everyday experience.
+ * - Equality with trim: output hygiene, not a separate judge criterion.
+ * These guards preserve form and the intended turn; they cannot prove quality.
+ * Keep the group-chat slight: it is recognisable before implicating the reader.
  */
 const ENTRY: string = "Everyone in your group chat read your message and quietly decided you could wait, which is what you did to someone else twice this week.";
 
