@@ -1,0 +1,11 @@
+{
+  "name": "u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: a single unpopular truth about the group chat that quietly turns on whoever is reading it.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
